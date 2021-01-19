@@ -6,4 +6,4 @@ En esta wiki veremos
 * Hábitos.
 * Cuanto viven.
 
-Para saberlos es visitar este [enlace](Instalación)
+Para saberlos es visitar este [enlace](Leones)
