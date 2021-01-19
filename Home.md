@@ -1,8 +1,9 @@
-# Bienvenidos a la wiki del TestWiki!
-Aquí probaremos la creación de paginas wiki.
+# Bienvenidos a la wiki del Test Wiki!
+¿Cómo es la vida de los leones?
 
-* Bla
-* ble
-* bli
+En esta wiki veremos
+* Que comen.
+* Hábitos.
+* Cuanto viven.
 
-Para saber los pasos de instalación puedes visitar este [enlace](Instalación)
+Para saberlos es visitar este [enlace](Instalación)
